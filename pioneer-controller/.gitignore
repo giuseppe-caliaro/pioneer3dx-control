@@ -1,0 +1,27 @@
+# Ignora i file binari e gli oggetti di compilazione
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+
+# Ignora le cartelle di compilazione standard
+build/
+Debug/
+Release/
+_build/
+
+# Ignora i file dell'IDE (es. STM32CubeIDE o VS Code)
+.metadata/
+.history/
+.vscode/
+
+# Ignora le impostazioni del progetto specifiche dell'utente
+.settings/
+*.launch
+*.cproject
+*.project
+*.mk
+
+# Ignora i file di log o output
+*.log

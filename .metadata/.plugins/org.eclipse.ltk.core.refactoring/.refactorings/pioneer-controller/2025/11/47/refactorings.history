@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;pioneer-controller/pioneer_controller.ioc&apos; to &apos;pioneer-controller.ioc&apos;" description="Rename resource &apos;pioneer_controller.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="pioneer_controller.ioc" name="pioneer-controller.ioc" stamp="1763910796221" updateReferences="true"/>
+</session>
